@@ -28,7 +28,7 @@ Regularidad:
 |Req|Detalle|
 |:-|:-|
 |CRUD simple|1. CRUD Usuario<br>2. CRUD Sede<br>3. CRUD Actividad<br>4. CRUD Turnos|
-|CRUD dependiente|1. CRUD Rutina {depende de} CRUD Socio<br>2. CRUD Sede {depende de} CRUD Usuario(Administrador)|
+|CRUD dependiente|1. CRUD ACtividad {depende de} CRUD Sede<br>2. CRUD Sede {depende de} CRUD Usuario(Administrador)|
 |Listado<br>+<br>detalle| 1. Listado clientes mostrando documento, nombre, correo, membresía, estado cuenta y vencimiento de la cuota (filtros según membresía o estado)<br> 2. Listado de profesores, muestra nombre, dni, especialidad, turno, contacto, sede asignada y estado cuenta|
 |CUU/Epic|1. Calcular precio de cuota a un usuario<br>2. Generar link de pago para la cuota|
 
